@@ -519,6 +519,9 @@
     const vids = [];
     clips.forEach((c, i) => {
       const li = el('li', 'clip');
+      const ar = c.w && c.h ? c.w / c.h : 0.8;
+      li.style.setProperty('--ar', ar.toFixed(4));
+      if (ar > 1) li.classList.add('is-wide');
       li.style.setProperty('--rot', ((r() - 0.5) * 5).toFixed(1) + 'deg');
       const v = el('video', 'clip__v');
       v.muted = true; v.loop = true; v.playsInline = true;
@@ -571,6 +574,7 @@
         const cb = clipBox;
         cb.idx = (n + cb.clips.length) % cb.clips.length;
         const c = cb.clips[cb.idx];
+        cb.dlg.style.setProperty('--ar', (c.w && c.h ? c.w / c.h : 0.8).toFixed(4));
         cb.v.poster = c.poster || '';
         cb.v.src = c.src;
         cb.v.muted = false;

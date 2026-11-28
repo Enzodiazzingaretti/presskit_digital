@@ -516,10 +516,11 @@ html.js .sec__head.is-in .kick__n, html.js .flyer.is-in .kick__n { opacity: 1; t
 .stage__cities { position: absolute; right: var(--pad); top: 13%; margin: 0; font-size: 15px; color: var(--bone); transform: rotate(4deg); text-shadow: 0 2px 8px #000; }
 .clips { position: relative; margin-top: 40px; }
 .clips[hidden] { display: none; }
-.clips__list { display: flex; gap: 18px; margin: 0 calc(var(--pad) * -1); padding: 14px var(--pad) 26px; list-style: none; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.clips__list { display: flex; align-items: center; gap: 18px; margin: 0 calc(var(--pad) * -1); padding: 14px var(--pad) 26px; list-style: none; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .clips__list::-webkit-scrollbar { display: none; }
-.clip { position: relative; flex: 0 0 min(64vw, 300px); scroll-snap-align: center; transform: rotate(var(--rot, 0deg)); }
-.clip__v { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: #1a1a1a; border: 7px solid var(--paper-hi); box-shadow: 0 16px 30px rgba(0, 0, 0, .55); }
+.clip { position: relative; flex: 0 0 auto; scroll-snap-align: center; transform: rotate(var(--rot, 0deg)); }
+.clip__v { display: block; height: min(440px, 70vh); width: auto; aspect-ratio: var(--ar, .8); object-fit: cover; background: #1a1a1a; border: 7px solid var(--paper-hi); box-shadow: 0 16px 30px rgba(0, 0, 0, .55); }
+.clip.is-wide .clip__v { height: auto; width: min(84vw, 520px); }
 .clip__open { position: absolute; inset: 0; z-index: 2; width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
 .clip__open::after { content: ""; position: absolute; right: 16px; bottom: 16px; width: 36px; height: 36px; border-radius: 50%; background: var(--blood) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f6f2e9' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'><path d='M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5'/></svg>") center / 18px no-repeat; box-shadow: 0 2px 8px rgba(0, 0, 0, .5); transition: transform var(--beat) var(--kick); }
 .clip__open:hover::after, .clip__open:focus-visible::after { transform: scale(1.12); }
@@ -529,7 +530,7 @@ html.js .sec__head.is-in .kick__n, html.js .flyer.is-in .kick__n { opacity: 1; t
 .clipbox[open] { display: flex; align-items: center; justify-content: center; }
 .clipbox::backdrop { background: rgba(8, 7, 7, .94); }
 .clipbox__fig { position: relative; display: flex; flex-direction: column; align-items: center; gap: 12px; margin: 0; }
-.clipbox__v { display: block; width: min(92vw, calc((100dvh - 120px) * .8)); aspect-ratio: 4 / 5; object-fit: cover; background: #111; border: 7px solid var(--paper-hi); box-shadow: 0 20px 50px rgba(0, 0, 0, .7); }
+.clipbox__v { display: block; width: min(92vw, calc((100dvh - 150px) * var(--ar, .8))); height: auto; aspect-ratio: var(--ar, .8); object-fit: contain; background: #111; border: 7px solid var(--paper-hi); box-shadow: 0 20px 50px rgba(0, 0, 0, .7); }
 .clipbox__cap { margin: 0; font: 400 13px/1 var(--f-type); letter-spacing: .1em; text-transform: uppercase; color: var(--bone-2); }
 .clipbox__cap[hidden] { display: none; }
 .clipbox__btn { position: absolute; z-index: 2; width: 48px; height: 48px; padding: 0; border: 2px solid var(--paper-hi); border-radius: 50%; background: rgba(14, 13, 12, .7); color: var(--paper-hi); font: 700 22px/1 var(--f-body); cursor: pointer; }
@@ -546,8 +547,9 @@ html.js .sec__head.is-in .kick__n, html.js .flyer.is-in .kick__n { opacity: 1; t
 }
 .clip__cap { position: absolute; z-index: 3; left: 14px; bottom: 16px; padding: 3px 7px; font: 400 12px/1 var(--f-type); letter-spacing: .08em; text-transform: uppercase; color: var(--paper-hi); background: rgba(14, 13, 12, .72); pointer-events: none; }
 @media (min-width: 900px) {
-  .clips__list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px 26px; margin: 0; padding: 14px 0 0; overflow: visible; }
-  .clip { flex: none; }
+  .clips__list { display: block; columns: 3; column-gap: 28px; margin: 0; padding: 14px 0 0; overflow: visible; }
+  .clip { display: block; margin: 0 0 30px; break-inside: avoid; }
+  .clip__v, .clip.is-wide .clip__v { width: 100%; height: auto; }
 }
 .crew { display: grid; grid-template-columns: minmax(0, 1fr); gap: 60px; margin-top: 70px; }
 .crew__wall { min-width: 0; }

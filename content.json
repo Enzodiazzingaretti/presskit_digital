@@ -577,53 +577,73 @@
   },
   "clips": [
     {
-      "src": "assets/live/clip-10.mp4",
-      "poster": "assets/live/clip-10.webp",
+      "src": "assets/live/clip-10.mp4?v=2",
+      "poster": "assets/live/clip-10.webp?v=2",
+      "w": 720,
+      "h": 1280,
       "caption": "2026"
     },
     {
-      "src": "assets/live/clip-06.mp4",
-      "poster": "assets/live/clip-06.webp",
+      "src": "assets/live/clip-06.mp4?v=2",
+      "poster": "assets/live/clip-06.webp?v=2",
+      "w": 720,
+      "h": 1280,
       "caption": "2025"
     },
     {
-      "src": "assets/live/clip-07.mp4",
-      "poster": "assets/live/clip-07.webp",
+      "src": "assets/live/clip-07.mp4?v=2",
+      "poster": "assets/live/clip-07.webp?v=2",
+      "w": 720,
+      "h": 1280,
       "caption": "2025"
     },
     {
-      "src": "assets/live/clip-08.mp4",
-      "poster": "assets/live/clip-08.webp",
+      "src": "assets/live/clip-08.mp4?v=2",
+      "poster": "assets/live/clip-08.webp?v=2",
+      "w": 720,
+      "h": 1280,
       "caption": "2025"
     },
     {
-      "src": "assets/live/clip-09.mp4",
-      "poster": "assets/live/clip-09.webp",
+      "src": "assets/live/clip-09.mp4?v=2",
+      "poster": "assets/live/clip-09.webp?v=2",
+      "w": 1280,
+      "h": 692,
       "caption": "2025"
     },
     {
-      "src": "assets/live/clip-01.mp4",
-      "poster": "assets/live/clip-01.webp",
+      "src": "assets/live/clip-01.mp4?v=2",
+      "poster": "assets/live/clip-01.webp?v=2",
+      "w": 720,
+      "h": 1280,
       "caption": "2024"
     },
     {
-      "src": "assets/live/clip-02.mp4",
-      "poster": "assets/live/clip-02.webp",
+      "src": "assets/live/clip-02.mp4?v=2",
+      "poster": "assets/live/clip-02.webp?v=2",
+      "w": 1280,
+      "h": 720,
       "caption": "2024"
     },
     {
-      "src": "assets/live/clip-03.mp4",
-      "poster": "assets/live/clip-03.webp",
+      "src": "assets/live/clip-03.mp4?v=2",
+      "poster": "assets/live/clip-03.webp?v=2",
+      "w": 720,
+      "h": 1280,
       "caption": "Secta Club · 2024"
     },
     {
-      "src": "assets/live/clip-04.mp4",
-      "poster": "assets/live/clip-04.webp",
+      "src": "assets/live/clip-04.mp4?v=2",
+      "poster": "assets/live/clip-04.webp?v=2",
+      "w": 1280,
+      "h": 720,
       "caption": "2024"
     },
     {
-      "src": "assets/live/clip-05.mp4",
-      "poster": "assets/live/clip-05.webp",
+      "src": "assets/live/clip-05.mp4?v=2",
+      "poster": "assets/live/clip-05.webp?v=2",
+      "w": 584,
+      "h": 1280,
       "caption": "Secta Club · 2024"
     }
   ]
