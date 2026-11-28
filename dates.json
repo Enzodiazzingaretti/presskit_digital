@@ -4,6 +4,16 @@
       "date": "2026-05-16",
       "city": "San Rafael",
       "venue": "Boing Clap"
+    },
+    {
+      "date": "2026-12-31",
+      "city": "Año Nuevo · Mendoza",
+      "venue": "Bodega Los Toneles"
+    },
+    {
+      "date": "2027-02-06",
+      "city": "Valparaíso · Chile",
+      "venue": "Delotrolado"
     }
   ]
 }
