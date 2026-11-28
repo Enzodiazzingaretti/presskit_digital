@@ -625,7 +625,7 @@
       const th = el('span', 'reels__thumb');
       const img = el('img');
       // la portada en alta; si el video no la tiene, YouTube devuelve un gris de 120px
-      img.src = 'https://i.ytimg.com/vi/' + id + '/maxresdefault.jpg';
+      img.src = v.thumb || 'https://i.ytimg.com/vi/' + id + '/maxresdefault.jpg';
       img.addEventListener('load', () => { if (img.naturalWidth <= 120 && !img.dataset.fb) { img.dataset.fb = 1; img.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg'; } });
       img.addEventListener('error', () => { if (!img.dataset.fb) { img.dataset.fb = 1; img.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg'; } });
       img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';

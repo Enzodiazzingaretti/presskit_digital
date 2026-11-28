@@ -59,7 +59,8 @@
         "es": "Set de techno para Happy Sessions 14. Por un problema técnico no pude usar la carpeta que había preparado para esa fecha: el set se armó en el momento, con música de otras fechas que no era la pensada para ese día.",
         "en": "Techno set for Happy Sessions 14. A technical problem kept me from using the folder I had prepared for the date, so the set was built on the spot with music from other gigs that wasn't what I had planned for that day.",
         "pt": "Set de techno para o Happy Sessions 14. Um problema técnico me impediu de usar a pasta que eu tinha preparado para a data: o set foi montado na hora, com músicas de outras datas que não eram as planejadas para aquele dia."
-      }
+      },
+      "thumb": "assets/sets/happy.webp"
     },
     {
       "url": "https://youtu.be/5t52KmZhGCc",
@@ -77,7 +78,8 @@
         "es": "Improvisado en el momento, sin nada preparado de antes.",
         "en": "Improvised on the spot, nothing prepared beforehand.",
         "pt": "Improvisado na hora, sem nada preparado antes."
-      }
+      },
+      "thumb": "assets/sets/industrial.webp"
     },
     {
       "url": "https://youtu.be/3r4pIKcuirs",
@@ -95,7 +97,8 @@
         "es": "Improvisado en el momento, sin nada preparado de antes. 100% mezcla con CDJ, grabado en un estudio privado.",
         "en": "Improvised on the spot, nothing prepared beforehand. 100% CDJ mixing, recorded in a private studio.",
         "pt": "Improvisado na hora, sem nada preparado antes. 100% mixagem com CDJ, gravado em um estúdio privado."
-      }
+      },
+      "thumb": "assets/sets/hardtechno.webp"
     },
     {
       "url": "https://youtu.be/eBhTdJpH7DQ",
@@ -113,7 +116,8 @@
         "es": "Improvisado en el momento, sin nada preparado de antes. 100% mezcla con CDJ, grabado en un estudio privado.",
         "en": "Improvised on the spot, nothing prepared beforehand. 100% CDJ mixing, recorded in a private studio.",
         "pt": "Improvisado na hora, sem nada preparado antes. 100% mixagem com CDJ, gravado em um estúdio privado."
-      }
+      },
+      "thumb": "assets/sets/hardgroove.webp"
     }
   ],
   "sets": [
