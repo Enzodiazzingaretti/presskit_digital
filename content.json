@@ -33,7 +33,7 @@
     "bio": true,
     "rider": true,
     "live": true,
-    "videos": false,
+    "videos": true,
     "about": true
   },
   "images": {
@@ -43,6 +43,24 @@
     "riderDiagram": "assets/ink/rider-ink.webp"
   },
   "videos": [
+    {
+      "url": "https://youtu.be/zkCGSwF465g",
+      "label": {
+        "es": "DJ Set",
+        "en": "DJ Set",
+        "pt": "DJ Set"
+      },
+      "title": {
+        "es": "KEXXY — Happy Sessions 14",
+        "en": "KEXXY — Happy Sessions 14",
+        "pt": "KEXXY — Happy Sessions 14"
+      },
+      "desc": {
+        "es": "Set de techno para Happy Sessions 14, del canal Happy Sounds.",
+        "en": "Techno set for Happy Sessions 14, on the Happy Sounds channel.",
+        "pt": "Set de techno para o Happy Sessions 14, do canal Happy Sounds."
+      }
+    },
     {
       "url": "https://youtu.be/3r4pIKcuirs",
       "label": {
