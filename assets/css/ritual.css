@@ -409,25 +409,24 @@ html.js .sec__head.is-in .kick__n, html.js .flyer.is-in .kick__n { opacity: 1; t
 .tape-set__player iframe { display: block; width: 100%; height: 166px; border: 0; }
 .reels { display: flex; flex-direction: column; gap: 14px; margin-top: 30px; }
 .reels[hidden] { display: none; }
-.reels__list { margin: 0; padding: 0; list-style: none; }
-.reels__list a { display: grid; grid-template-columns: 132px minmax(0, 1fr); align-items: center; gap: 16px 18px; padding: 16px 0; border-bottom: 2px dashed var(--bone-2); text-decoration: none; }
-.reels__thumb { position: relative; display: block; aspect-ratio: 16 / 9; background: #1a1a1a; border: 5px solid var(--paper-hi); box-shadow: 0 10px 20px rgba(0, 0, 0, .5); transform: rotate(-1.5deg); overflow: hidden; }
-.reels__list li:nth-child(even) .reels__thumb { transform: rotate(1.2deg); }
-.reels__thumb img { width: 100%; height: 100%; object-fit: cover; filter: contrast(1.05); transition: filter var(--beat); }
-.reels__play { position: absolute; left: 50%; top: 50%; width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%; background: var(--blood); box-shadow: 0 2px 8px rgba(0, 0, 0, .5); }
-.reels__play::after { content: ""; position: absolute; left: 13px; top: 10px; border-style: solid; border-width: 7px 0 7px 11px; border-color: transparent transparent transparent var(--paper-hi); }
-.reels__body { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; min-width: 0; }
-.reels__body b { font: 900 22px/1.05 var(--f-head); font-stretch: 70%; text-transform: uppercase; overflow-wrap: anywhere; }
-.reels__yt { display: none; font: 400 14px/1 var(--f-type); color: var(--bone-2); white-space: nowrap; }
+.reels__list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 34px; margin: 0; padding: 6px 0 0; list-style: none; }
+.reels__list a { display: flex; flex-direction: column; gap: 18px; text-decoration: none; }
+.reels__thumb { position: relative; display: block; aspect-ratio: 16 / 9; background: #1a1a1a; border: 7px solid var(--paper-hi); box-shadow: 0 16px 32px rgba(0, 0, 0, .55); transform: rotate(-1deg); overflow: hidden; }
+.reels__list li:nth-child(even) .reels__thumb { transform: rotate(.8deg); }
+.reels__thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--bar) var(--kick), filter var(--beat); }
+.reels__play { position: absolute; left: 50%; top: 50%; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; background: var(--blood); box-shadow: 0 4px 14px rgba(0, 0, 0, .55); transition: transform var(--beat) var(--kick); }
+.reels__play::after { content: ""; position: absolute; left: 22px; top: 17px; border-style: solid; border-width: 12px 0 12px 19px; border-color: transparent transparent transparent var(--paper-hi); }
+.reels__body { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; min-width: 0; }
+.reels__body b { font: 900 clamp(24px, 3vw, 34px)/1 var(--f-head); font-stretch: 70%; text-transform: uppercase; overflow-wrap: anywhere; }
+.reels__desc { max-width: 60ch; font: 400 15px/1.5 var(--f-body); color: var(--bone-2); }
+.reels__desc[hidden] { display: none; }
+.reels__yt { font: 400 13px/1 var(--f-type); letter-spacing: .06em; color: var(--bone-2); white-space: nowrap; }
 .reels__list a:hover b { color: var(--blood); }
-.reels__list a:hover .reels__thumb img { filter: contrast(1.1) brightness(1.1); }
+.reels__list a:hover .reels__thumb img { transform: scale(1.04); filter: brightness(1.08); }
+.reels__list a:hover .reels__play { transform: scale(1.1); }
 .reels__tag { font: 400 12px/1 var(--f-type); font-style: normal; letter-spacing: .08em; color: var(--bone-2); border: 1.5px dashed currentColor; padding: 4px 7px; white-space: nowrap; }
-@media (min-width: 640px) {
-  .reels__list a { grid-template-columns: 220px minmax(0, 1fr) auto; gap: 24px; }
-  .reels__body b { font-size: 28px; }
-  .reels__yt { display: block; }
-  .reels__play { width: 44px; height: 44px; margin: -22px 0 0 -22px; }
-  .reels__play::after { left: 17px; top: 13px; border-width: 9px 0 9px 14px; }
+@media (min-width: 900px) {
+  .reels__list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 40px; }
 }
 .reels__tag[hidden] { display: none; }
 

@@ -56,9 +56,9 @@
         "pt": "KEXXY — Happy Sessions 14"
       },
       "desc": {
-        "es": "Set de techno para Happy Sessions 14, del canal Happy Sounds.",
-        "en": "Techno set for Happy Sessions 14, on the Happy Sounds channel.",
-        "pt": "Set de techno para o Happy Sessions 14, do canal Happy Sounds."
+        "es": "Set de techno para Happy Sessions 14. Por un problema técnico no pude usar la carpeta que había preparado para esa fecha: el set se armó en el momento, con música de otras fechas que no era la pensada para ese día.",
+        "en": "Techno set for Happy Sessions 14. A technical problem kept me from using the folder I had prepared for the date, so the set was built on the spot with music from other gigs that wasn't what I had planned for that day.",
+        "pt": "Set de techno para o Happy Sessions 14. Um problema técnico me impediu de usar a pasta que eu tinha preparado para a data: o set foi montado na hora, com músicas de outras datas que não eram as planejadas para aquele dia."
       }
     },
     {
@@ -577,71 +577,81 @@
   },
   "clips": [
     {
-      "src": "assets/live/clip-10.mp4?v=2",
-      "poster": "assets/live/clip-10.webp?v=2",
+      "src": "assets/live/clip-10.mp4?v=3",
+      "preview": "assets/live/clip-10-p.mp4",
+      "poster": "assets/live/clip-10.webp?v=3",
       "w": 720,
       "h": 1280,
       "caption": "2026"
     },
     {
-      "src": "assets/live/clip-06.mp4?v=2",
-      "poster": "assets/live/clip-06.webp?v=2",
+      "src": "assets/live/clip-06.mp4?v=3",
+      "preview": "assets/live/clip-06-p.mp4",
+      "poster": "assets/live/clip-06.webp?v=3",
       "w": 720,
       "h": 1280,
       "caption": "2025"
     },
     {
-      "src": "assets/live/clip-07.mp4?v=2",
-      "poster": "assets/live/clip-07.webp?v=2",
+      "src": "assets/live/clip-07.mp4?v=3",
+      "preview": "assets/live/clip-07-p.mp4",
+      "poster": "assets/live/clip-07.webp?v=3",
       "w": 720,
       "h": 1280,
       "caption": "2025"
     },
     {
-      "src": "assets/live/clip-08.mp4?v=2",
-      "poster": "assets/live/clip-08.webp?v=2",
+      "src": "assets/live/clip-08.mp4?v=3",
+      "preview": "assets/live/clip-08-p.mp4",
+      "poster": "assets/live/clip-08.webp?v=3",
       "w": 720,
       "h": 1280,
       "caption": "2025"
     },
     {
-      "src": "assets/live/clip-09.mp4?v=2",
-      "poster": "assets/live/clip-09.webp?v=2",
+      "src": "assets/live/clip-09.mp4?v=3",
+      "preview": "assets/live/clip-09-p.mp4",
+      "poster": "assets/live/clip-09.webp?v=3",
       "w": 1280,
       "h": 692,
       "caption": "2025"
     },
     {
-      "src": "assets/live/clip-01.mp4?v=2",
-      "poster": "assets/live/clip-01.webp?v=2",
+      "src": "assets/live/clip-01.mp4?v=3",
+      "preview": "assets/live/clip-01-p.mp4",
+      "poster": "assets/live/clip-01.webp?v=3",
       "w": 720,
       "h": 1280,
       "caption": "2024"
     },
     {
-      "src": "assets/live/clip-02.mp4?v=2",
-      "poster": "assets/live/clip-02.webp?v=2",
+      "src": "assets/live/clip-02.mp4?v=3",
+      "preview": "assets/live/clip-02-p.mp4",
+      "poster": "assets/live/clip-02.webp?v=3",
       "w": 1280,
       "h": 720,
       "caption": "2024"
     },
     {
-      "src": "assets/live/clip-03.mp4?v=2",
-      "poster": "assets/live/clip-03.webp?v=2",
+      "src": "assets/live/clip-03.mp4?v=3",
+      "preview": "assets/live/clip-03-p.mp4",
+      "poster": "assets/live/clip-03.webp?v=3",
       "w": 720,
       "h": 1280,
       "caption": "Secta Club · 2024"
     },
     {
-      "src": "assets/live/clip-04.mp4?v=2",
-      "poster": "assets/live/clip-04.webp?v=2",
+      "src": "assets/live/clip-04.mp4?v=3",
+      "preview": "assets/live/clip-04-p.mp4",
+      "poster": "assets/live/clip-04.webp?v=3",
       "w": 1280,
       "h": 720,
       "caption": "2024"
     },
     {
-      "src": "assets/live/clip-05.mp4?v=2",
-      "poster": "assets/live/clip-05.webp?v=2",
+      "src": "assets/live/clip-05.mp4?v=3",
+      "preview": "assets/live/clip-05-p.mp4",
+      "poster": "assets/live/clip-05.webp?v=3",
       "w": 584,
       "h": 1280,
       "caption": "Secta Club · 2024"
