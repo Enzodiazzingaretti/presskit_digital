@@ -577,6 +577,11 @@
   },
   "clips": [
     {
+      "src": "assets/live/clip-10.mp4",
+      "poster": "assets/live/clip-10.webp",
+      "caption": "2026"
+    },
+    {
       "src": "assets/live/clip-06.mp4",
       "poster": "assets/live/clip-06.webp",
       "caption": "2025"
