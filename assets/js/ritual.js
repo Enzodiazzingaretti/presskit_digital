@@ -558,7 +558,16 @@
       a.target = '_blank'; a.rel = 'noopener';
       a.dataset.vi = i;
       a.addEventListener('click', () => track('video_open', { video: i + 1 }));
-      a.append(el('b'), el('i', 'reels__tag'), el('span', null, 'YouTube ↗'));
+      const id = ytId(v.url);
+      const th = el('span', 'reels__thumb');
+      const img = el('img');
+      img.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg';
+      img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
+      img.width = 480; img.height = 360;
+      th.append(img, el('span', 'reels__play'));
+      const body = el('span', 'reels__body');
+      body.append(el('b'), el('i', 'reels__tag'));
+      a.append(th, body, el('span', 'reels__yt', 'YouTube ↗'));
       li.append(a);
       list.append(li);
     });
@@ -577,7 +586,7 @@
     });
     $$('#reelsList a').forEach((a) => {
       const v = (((content && content.videos) || []).filter((x) => x && ytId(x.url)))[+a.dataset.vi];
-      a.firstChild.textContent = (v && pickText(v.title)) || 'Video ' + pad2(+a.dataset.vi + 1);
+      a.querySelector('b').textContent = (v && pickText(v.title)) || 'Video ' + pad2(+a.dataset.vi + 1);
       const tag = a.querySelector('.reels__tag');
       tag.textContent = (v && pickText(v.label)) || '';
       tag.hidden = !tag.textContent;

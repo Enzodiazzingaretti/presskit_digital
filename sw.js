@@ -2,12 +2,12 @@
    - HTML, content.json y dates.json: primero la red (siempre lo último que publicó el panel); la caché es el respaldo sin conexión.
    - Assets: primero la caché. Los CSS/JS llevan ?v= para invalidarse al cambiar.
    - Videos y pedidos con Range: no se tocan (Safari necesita las respuestas 206 tal cual). */
-const CACHE_NAME = 'kexxy-ink-8';
+const CACHE_NAME = 'kexxy-ink-9';
 const STATIC_ASSETS = [
   '/',
   '/index.html',
-  '/assets/css/ritual.css?v=8',
-  '/assets/js/ritual.js?v=10',
+  '/assets/css/ritual.css?v=9',
+  '/assets/js/ritual.js?v=11',
   '/assets/brand/kexxy-sigil.svg',
   '/assets/ink/logo-sticker-800.webp',
   '/assets/ink/logo-ink-800.webp',
