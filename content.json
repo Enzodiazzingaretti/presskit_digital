@@ -577,6 +577,26 @@
   },
   "clips": [
     {
+      "src": "assets/live/clip-06.mp4",
+      "poster": "assets/live/clip-06.webp",
+      "caption": "2025"
+    },
+    {
+      "src": "assets/live/clip-07.mp4",
+      "poster": "assets/live/clip-07.webp",
+      "caption": "2025"
+    },
+    {
+      "src": "assets/live/clip-08.mp4",
+      "poster": "assets/live/clip-08.webp",
+      "caption": "2025"
+    },
+    {
+      "src": "assets/live/clip-09.mp4",
+      "poster": "assets/live/clip-09.webp",
+      "caption": "2025"
+    },
+    {
       "src": "assets/live/clip-01.mp4",
       "poster": "assets/live/clip-01.webp",
       "caption": "2024"
