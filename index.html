@@ -32,7 +32,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preload" as="image" href="assets/ink/cover-ink-mask.webp" fetchpriority="high" />
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Pirata+One&family=Rock+Salt&family=Special+Elite&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/ritual.css?v=7" />
+  <link rel="stylesheet" href="assets/css/ritual.css?v=8" />
 
   <!-- La intro (logo rojo → cromo) corre solo la primera vez por sesión y nunca con movimiento reducido -->
   <script>
@@ -334,6 +334,9 @@
       </div>
 
       <div class="wrap">
+        <div class="clips" id="clips" hidden>
+          <ol class="clips__list" id="clipsList"></ol>
+        </div>
         <div class="crew">
           <div class="crew__wall">
             <h3 class="label"><span data-i18n="live.festTitle">Productoras</span> <span class="label__n" id="hotcueCount">08</span></h3>
@@ -509,7 +512,7 @@
 
   <div class="toasts" id="toasts" aria-live="polite" aria-atomic="true"></div>
 
-  <script src="assets/js/ritual.js?v=9" defer></script>
+  <script src="assets/js/ritual.js?v=10" defer></script>
   <script>
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });

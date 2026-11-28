@@ -500,6 +500,17 @@ html.js .sec__head.is-in .kick__n, html.js .flyer.is-in .kick__n { opacity: 1; t
 .stage__img { width: 170vw; max-width: none; height: auto; margin-left: -35vw; }
 .stamp--live { position: absolute; left: var(--pad); top: 2%; color: var(--blood); background: var(--xerox); transform: rotate(-7deg); font-size: 18px; }
 .stage__cities { position: absolute; right: var(--pad); top: 13%; margin: 0; font-size: 15px; color: var(--bone); transform: rotate(4deg); text-shadow: 0 2px 8px #000; }
+.clips { position: relative; margin-top: 40px; }
+.clips[hidden] { display: none; }
+.clips__list { display: flex; gap: 18px; margin: 0 calc(var(--pad) * -1); padding: 14px var(--pad) 26px; list-style: none; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.clips__list::-webkit-scrollbar { display: none; }
+.clip { position: relative; flex: 0 0 min(64vw, 300px); scroll-snap-align: center; transform: rotate(var(--rot, 0deg)); }
+.clip__v { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: #1a1a1a; border: 7px solid var(--paper-hi); box-shadow: 0 16px 30px rgba(0, 0, 0, .55); }
+.clip__cap { position: absolute; left: 14px; bottom: 16px; padding: 3px 7px; font: 400 12px/1 var(--f-type); letter-spacing: .08em; text-transform: uppercase; color: var(--paper-hi); background: rgba(14, 13, 12, .72); pointer-events: none; }
+@media (min-width: 900px) {
+  .clips__list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px 26px; margin: 0; padding: 14px 0 0; overflow: visible; }
+  .clip { flex: none; }
+}
 .crew { display: grid; grid-template-columns: minmax(0, 1fr); gap: 60px; margin-top: 70px; }
 .crew__wall { min-width: 0; }
 .stickers { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 16px; margin: 22px 0 0; padding: 0; list-style: none; }
