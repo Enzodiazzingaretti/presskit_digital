@@ -518,7 +518,7 @@
       a.target = '_blank'; a.rel = 'noopener';
       a.dataset.vi = i;
       a.addEventListener('click', () => track('video_open', { video: i + 1 }));
-      a.append(el('b'), el('span', null, 'YouTube ↗'));
+      a.append(el('b'), el('i', 'reels__tag'), el('span', null, 'YouTube ↗'));
       li.append(a);
       list.append(li);
     });
@@ -538,6 +538,9 @@
     $$('#reelsList a').forEach((a) => {
       const v = (((content && content.videos) || []).filter((x) => x && ytId(x.url)))[+a.dataset.vi];
       a.firstChild.textContent = (v && pickText(v.title)) || 'Video ' + pad2(+a.dataset.vi + 1);
+      const tag = a.querySelector('.reels__tag');
+      tag.textContent = (v && pickText(v.label)) || '';
+      tag.hidden = !tag.textContent;
     });
   }
 

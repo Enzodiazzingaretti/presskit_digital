@@ -33,7 +33,7 @@
     "bio": true,
     "rider": true,
     "live": true,
-    "videos": false,
+    "videos": true,
     "about": true
   },
   "images": {
@@ -44,11 +44,47 @@
   },
   "videos": [
     {
-      "url": "https://youtu.be/3r4pIKcuirs",
+      "url": "https://youtu.be/zkCGSwF465g",
       "label": {
         "es": "DJ Set",
         "en": "DJ Set",
         "pt": "DJ Set"
+      },
+      "title": {
+        "es": "KEXXY — Happy Sessions 14",
+        "en": "KEXXY — Happy Sessions 14",
+        "pt": "KEXXY — Happy Sessions 14"
+      },
+      "desc": {
+        "es": "Set de techno para Happy Sessions 14, del canal Happy Sounds.",
+        "en": "Techno set for Happy Sessions 14, on the Happy Sounds channel.",
+        "pt": "Set de techno para o Happy Sessions 14, do canal Happy Sounds."
+      }
+    },
+    {
+      "url": "https://youtu.be/5t52KmZhGCc",
+      "label": {
+        "es": "Práctica",
+        "en": "Practice",
+        "pt": "Prática"
+      },
+      "title": {
+        "es": "KEXXY — Industrial Set",
+        "en": "KEXXY — Industrial Set",
+        "pt": "KEXXY — Industrial Set"
+      },
+      "desc": {
+        "es": "Improvisado en el momento, sin nada preparado de antes.",
+        "en": "Improvised on the spot, nothing prepared beforehand.",
+        "pt": "Improvisado na hora, sem nada preparado antes."
+      }
+    },
+    {
+      "url": "https://youtu.be/3r4pIKcuirs",
+      "label": {
+        "es": "Práctica",
+        "en": "Practice",
+        "pt": "Prática"
       },
       "title": {
         "es": "KEXXY — Hard Techno Set",
@@ -56,17 +92,17 @@
         "pt": "KEXXY — Hard Techno Set"
       },
       "desc": {
-        "es": "Un set de hard techno con mezclas rápidas y estructuras pesadas. 100% mezcla con CDJ grabado en un estudio privado.",
-        "en": "A hard techno set with fast mixing and heavy structures. 100% CDJ mixing recorded in a private studio.",
-        "pt": "Um set de hard techno com mixagens rápidas e estruturas pesadas. 100% mixagem com CDJ gravado em um estúdio privado."
+        "es": "Improvisado en el momento, sin nada preparado de antes. 100% mezcla con CDJ, grabado en un estudio privado.",
+        "en": "Improvised on the spot, nothing prepared beforehand. 100% CDJ mixing, recorded in a private studio.",
+        "pt": "Improvisado na hora, sem nada preparado antes. 100% mixagem com CDJ, gravado em um estúdio privado."
       }
     },
     {
       "url": "https://youtu.be/eBhTdJpH7DQ",
       "label": {
-        "es": "DJ Set",
-        "en": "DJ Set",
-        "pt": "DJ Set"
+        "es": "Práctica",
+        "en": "Practice",
+        "pt": "Prática"
       },
       "title": {
         "es": "KEXXY — Hardgroove Set",
@@ -74,9 +110,9 @@
         "pt": "KEXXY — Hardgroove Set"
       },
       "desc": {
-        "es": "Un set de hardgroove con mezclas rápidas y energía cruda. 100% mezcla con CDJ grabado en un estudio privado.",
-        "en": "A hardgroove set with fast mixing and raw energy. 100% CDJ mixing recorded in a private studio.",
-        "pt": "Um set de hardgroove com mixagens rápidas e energia crua. 100% mixagem com CDJ gravado em um estúdio privado."
+        "es": "Improvisado en el momento, sin nada preparado de antes. 100% mezcla con CDJ, grabado en un estudio privado.",
+        "en": "Improvised on the spot, nothing prepared beforehand. 100% CDJ mixing, recorded in a private studio.",
+        "pt": "Improvisado na hora, sem nada preparado antes. 100% mixagem com CDJ, gravado em um estúdio privado."
       }
     }
   ],

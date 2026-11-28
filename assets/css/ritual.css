@@ -413,6 +413,9 @@ html.js .sec__head.is-in .kick__n, html.js .flyer.is-in .kick__n { opacity: 1; t
 .reels__list a { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; border-bottom: 2px dashed var(--bone-2); text-decoration: none; font: 900 26px/1.1 var(--f-head); font-stretch: 70%; text-transform: uppercase; }
 .reels__list a span { font: 400 14px/1 var(--f-type); color: var(--bone-2); white-space: nowrap; }
 .reels__list a:hover { color: var(--blood); }
+.reels__list a b { flex: 1; }
+.reels__tag { font: 400 12px/1 var(--f-type); font-style: normal; letter-spacing: .08em; color: var(--bone-2); border: 1.5px dashed currentColor; padding: 4px 7px; white-space: nowrap; align-self: center; }
+.reels__tag[hidden] { display: none; }
 
 /* =====================================================================
    II · FECHAS — afiches pegados en la pared
