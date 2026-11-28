@@ -504,7 +504,8 @@
     mountWidget(d, false);
   }
 
-  // clips tocando en vivo: loops mudos que corren solo mientras están a la vista
+  // clips tocando en vivo: loops mudos que corren solo mientras están a la vista;
+  // al tocarlos se abren en grande y con sonido
   function buildClips() {
     const box = $('#clips');
     const list = $('#clipsList');
@@ -516,7 +517,7 @@
     const still = reduced() || saveData();
     const r = seeded(hashStr(clips.map((c) => c.src).join('|')));
     const vids = [];
-    clips.forEach((c) => {
+    clips.forEach((c, i) => {
       const li = el('li', 'clip');
       li.style.setProperty('--rot', ((r() - 0.5) * 5).toFixed(1) + 'deg');
       const v = el('video', 'clip__v');
@@ -525,9 +526,12 @@
       v.preload = 'none';
       if (c.poster) v.poster = c.poster;
       v.src = c.src;
-      v.setAttribute('aria-label', 'KEXXY en vivo' + (c.caption ? ' — ' + c.caption : ''));
-      if (still) v.controls = true;
-      li.append(v);
+      v.setAttribute('aria-hidden', 'true');
+      const open = el('button', 'clip__open');
+      open.type = 'button';
+      open.setAttribute('aria-label', 'Ver en grande con sonido' + (c.caption ? ' — ' + c.caption : ''));
+      open.addEventListener('click', () => openClip(clips, i));
+      li.append(v, open);
       if (c.caption) li.append(el('span', 'clip__cap', c.caption));
       list.append(li);
       vids.push(v);
@@ -536,12 +540,67 @@
     const io = new IntersectionObserver((es) => {
       es.forEach((e) => {
         const v = e.target;
-        if (e.isIntersecting && e.intersectionRatio >= 0.5 && !D.hidden) { const p = v.play(); if (p && p.catch) p.catch(() => {}); }
+        if (e.isIntersecting && e.intersectionRatio >= 0.5 && !D.hidden && !D.documentElement.classList.contains('is-clipbox')) { const p = v.play(); if (p && p.catch) p.catch(() => {}); }
         else v.pause();
       });
     }, { threshold: [0, 0.5] });
     vids.forEach((v) => io.observe(v));
+    clipVids = vids;
     D.addEventListener('visibilitychange', () => { if (D.hidden) vids.forEach((v) => v.pause()); });
+  }
+
+  let clipVids = [];
+  let clipBox = null;
+  function openClip(clips, start) {
+    let idx = start;
+    if (!clipBox) {
+      const dlg = el('dialog', 'clipbox');
+      dlg.setAttribute('aria-label', 'KEXXY en vivo');
+      const fig = el('div', 'clipbox__fig');
+      const v = el('video', 'clipbox__v');
+      v.controls = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.loop = true;
+      const cap = el('p', 'clipbox__cap');
+      fig.append(v, cap);
+      const close = el('button', 'clipbox__btn clipbox__close', '✕'); close.type = 'button'; close.setAttribute('aria-label', 'Cerrar');
+      const prev = el('button', 'clipbox__btn clipbox__prev', '←'); prev.type = 'button'; prev.setAttribute('aria-label', 'Anterior');
+      const next = el('button', 'clipbox__btn clipbox__next', '→'); next.type = 'button'; next.setAttribute('aria-label', 'Siguiente');
+      dlg.append(fig, prev, next, close);
+      D.body.append(dlg);
+      clipBox = { dlg, v, cap, prev, next, close, clips: [], idx: 0 };
+      const show = (n) => {
+        const cb = clipBox;
+        cb.idx = (n + cb.clips.length) % cb.clips.length;
+        const c = cb.clips[cb.idx];
+        cb.v.poster = c.poster || '';
+        cb.v.src = c.src;
+        cb.v.muted = false;
+        cb.cap.textContent = c.caption || '';
+        cb.cap.hidden = !c.caption;
+        const p = cb.v.play(); if (p && p.catch) p.catch(() => {});
+        track('clip_open', { clip: cb.idx + 1 });
+      };
+      clipBox.show = show;
+      prev.addEventListener('click', () => show(clipBox.idx - 1));
+      next.addEventListener('click', () => show(clipBox.idx + 1));
+      close.addEventListener('click', () => dlg.close());
+      dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+      dlg.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowLeft') { e.preventDefault(); show(clipBox.idx - 1); }
+        else if (e.key === 'ArrowRight') { e.preventDefault(); show(clipBox.idx + 1); }
+      });
+      dlg.addEventListener('close', () => {
+        v.pause(); v.removeAttribute('src'); v.load();
+        D.documentElement.classList.remove('is-clipbox');
+      });
+    }
+    clipBox.clips = clips;
+    const multi = clips.length > 1;
+    clipBox.prev.hidden = !multi; clipBox.next.hidden = !multi;
+    clipVids.forEach((x) => x.pause());
+    D.documentElement.classList.add('is-clipbox');
+    if (typeof clipBox.dlg.showModal === 'function') clipBox.dlg.showModal(); else clipBox.dlg.setAttribute('open', '');
+    clipBox.show(idx);
+    clipBox.close.focus();
   }
 
   function buildReels(vids) {
