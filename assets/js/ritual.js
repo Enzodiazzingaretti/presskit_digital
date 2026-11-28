@@ -504,6 +504,46 @@
     mountWidget(d, false);
   }
 
+  // clips tocando en vivo: loops mudos que corren solo mientras están a la vista
+  function buildClips() {
+    const box = $('#clips');
+    const list = $('#clipsList');
+    if (!box || !list) return;
+    const clips = ((content && content.clips) || []).filter((c) => c && c.src);
+    box.hidden = !sectionOn('live') || !clips.length;
+    list.replaceChildren();
+    if (box.hidden) return;
+    const still = reduced() || saveData();
+    const r = seeded(hashStr(clips.map((c) => c.src).join('|')));
+    const vids = [];
+    clips.forEach((c) => {
+      const li = el('li', 'clip');
+      li.style.setProperty('--rot', ((r() - 0.5) * 5).toFixed(1) + 'deg');
+      const v = el('video', 'clip__v');
+      v.muted = true; v.loop = true; v.playsInline = true;
+      v.setAttribute('muted', ''); v.setAttribute('playsinline', '');
+      v.preload = 'none';
+      if (c.poster) v.poster = c.poster;
+      v.src = c.src;
+      v.setAttribute('aria-label', 'KEXXY en vivo' + (c.caption ? ' — ' + c.caption : ''));
+      if (still) v.controls = true;
+      li.append(v);
+      if (c.caption) li.append(el('span', 'clip__cap', c.caption));
+      list.append(li);
+      vids.push(v);
+    });
+    if (still || !('IntersectionObserver' in window)) return;
+    const io = new IntersectionObserver((es) => {
+      es.forEach((e) => {
+        const v = e.target;
+        if (e.isIntersecting && e.intersectionRatio >= 0.5 && !D.hidden) { const p = v.play(); if (p && p.catch) p.catch(() => {}); }
+        else v.pause();
+      });
+    }, { threshold: [0, 0.5] });
+    vids.forEach((v) => io.observe(v));
+    D.addEventListener('visibilitychange', () => { if (D.hidden) vids.forEach((v) => v.pause()); });
+  }
+
   function buildReels(vids) {
     const box = $('#reels');
     const list = $('#reelsList');
@@ -759,6 +799,7 @@
       applyArtist();
       applyGenres();
       applyPromoters();
+      buildClips();
       buildDecks();
       setLang(l, false);
       observeStagger();

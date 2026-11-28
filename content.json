@@ -574,5 +574,37 @@
       "footer.made": "Feito em Mendoza, Argentina",
       "nav.close": "Fechar"
     }
-  }
+  },
+  "clips": [
+    {
+      "src": "assets/live/live-01.mp4",
+      "poster": "assets/live/live-01.webp",
+      "caption": "2024"
+    },
+    {
+      "src": "assets/live/live-02.mp4",
+      "poster": "assets/live/live-02.webp",
+      "caption": "2024"
+    },
+    {
+      "src": "assets/live/live-03.mp4",
+      "poster": "assets/live/live-03.webp",
+      "caption": "2024"
+    },
+    {
+      "src": "assets/live/live-04.mp4",
+      "poster": "assets/live/live-04.webp",
+      "caption": "Secta Club · 2024"
+    },
+    {
+      "src": "assets/live/live-05.mp4",
+      "poster": "assets/live/live-05.webp",
+      "caption": "2024"
+    },
+    {
+      "src": "assets/live/live-06.mp4",
+      "poster": "assets/live/live-06.webp",
+      "caption": "Secta Club · 2024"
+    }
+  ]
 }
