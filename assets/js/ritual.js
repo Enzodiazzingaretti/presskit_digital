@@ -528,7 +528,7 @@
       v.setAttribute('muted', ''); v.setAttribute('playsinline', '');
       v.preload = 'none';
       if (c.poster) v.poster = c.poster;
-      v.src = c.src;
+      v.src = c.preview || c.src;
       v.setAttribute('aria-hidden', 'true');
       const open = el('button', 'clip__open');
       open.type = 'button';
@@ -624,12 +624,15 @@
       const id = ytId(v.url);
       const th = el('span', 'reels__thumb');
       const img = el('img');
-      img.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg';
+      // la portada en alta; si el video no la tiene, YouTube devuelve un gris de 120px
+      img.src = 'https://i.ytimg.com/vi/' + id + '/maxresdefault.jpg';
+      img.addEventListener('load', () => { if (img.naturalWidth <= 120 && !img.dataset.fb) { img.dataset.fb = 1; img.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg'; } });
+      img.addEventListener('error', () => { if (!img.dataset.fb) { img.dataset.fb = 1; img.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg'; } });
       img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
-      img.width = 480; img.height = 360;
+      img.width = 1280; img.height = 720;
       th.append(img, el('span', 'reels__play'));
       const body = el('span', 'reels__body');
-      body.append(el('b'), el('i', 'reels__tag'));
+      body.append(el('b'), el('i', 'reels__tag'), el('span', 'reels__desc'));
       a.append(th, body, el('span', 'reels__yt', 'YouTube ↗'));
       li.append(a);
       list.append(li);
@@ -653,6 +656,9 @@
       const tag = a.querySelector('.reels__tag');
       tag.textContent = (v && pickText(v.label)) || '';
       tag.hidden = !tag.textContent;
+      const desc = a.querySelector('.reels__desc');
+      desc.textContent = (v && pickText(v.desc)) || '';
+      desc.hidden = !desc.textContent;
     });
   }
 
