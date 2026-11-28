@@ -577,33 +577,28 @@
   },
   "clips": [
     {
-      "src": "assets/live/live-01.mp4",
-      "poster": "assets/live/live-01.webp",
+      "src": "assets/live/clip-01.mp4",
+      "poster": "assets/live/clip-01.webp",
       "caption": "2024"
     },
     {
-      "src": "assets/live/live-02.mp4",
-      "poster": "assets/live/live-02.webp",
+      "src": "assets/live/clip-02.mp4",
+      "poster": "assets/live/clip-02.webp",
       "caption": "2024"
     },
     {
-      "src": "assets/live/live-03.mp4",
-      "poster": "assets/live/live-03.webp",
-      "caption": "2024"
-    },
-    {
-      "src": "assets/live/live-04.mp4",
-      "poster": "assets/live/live-04.webp",
+      "src": "assets/live/clip-03.mp4",
+      "poster": "assets/live/clip-03.webp",
       "caption": "Secta Club · 2024"
     },
     {
-      "src": "assets/live/live-05.mp4",
-      "poster": "assets/live/live-05.webp",
+      "src": "assets/live/clip-04.mp4",
+      "poster": "assets/live/clip-04.webp",
       "caption": "2024"
     },
     {
-      "src": "assets/live/live-06.mp4",
-      "poster": "assets/live/live-06.webp",
+      "src": "assets/live/clip-05.mp4",
+      "poster": "assets/live/clip-05.webp",
       "caption": "Secta Club · 2024"
     }
   ]
